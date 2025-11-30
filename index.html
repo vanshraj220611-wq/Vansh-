@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANSH – Premium Short-Form Script Writer</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Inter font globally and ensure high contrast for the dark theme */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Ultra dark background */
+            color: #e5e7eb; /* Light gray text */
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Styling for the glossy metallic feel */
+        .premium-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+        .premium-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5), 0 3px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Metallic Gradient Accent for Headings/Text (Black Silver Gradient) */
+        .metallic-text {
+            background: linear-gradient(120deg, #f0f0f0 20%, #aaaaaa 60%, #e0e0e0 80%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            font-weight: 800;
+        }
+        
+        /* Subtle Wave Pattern Background Effect */
+        .wave-bg {
+            background-image: radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              radial-gradient(circle at 90% 90%, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+
+        /* Custom Styles for Pricing Card Glow */
+        .pricing-card-glow {
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #444;
+        }
+        .pricing-card-glow.best-value {
+            border: 2px solid #34d399; /* Green accent for best value */
+            box-shadow: 0 0 20px rgba(52, 211, 153, 0.3);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="wave-bg">
+    <div class="max-w-4xl mx-auto p-4 md:p-8">
+        
+        <!-- Navigation (Simple scroll links for mobile) -->
+        <nav class="fixed bottom-0 left-0 right-0 bg-gray-900/95 backdrop-blur-sm z-50 shadow-t-xl md:hidden">
+            <div class="flex justify-around text-xs p-2">
+                <a href="#about" class="text-gray-400 hover:text-teal-400 p-2 rounded-lg text-center">About</a>
+                <a href="#scripts" class="text-gray-400 hover:text-teal-400 p-2 rounded-lg text-center">Scripts</a>
+                <a href="#pricing" class="text-gray-400 hover:text-teal-400 p-2 rounded-lg text-center">Pricing</a>
+                <a href="#contact" class="text-gray-400 hover:text-teal-400 p-2 rounded-lg text-center">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Header / Hero Section -->
+        <header class="text-center py-16 mb-12 rounded-2xl bg-gray-800/80 shadow-2xl">
+            <h1 class="text-xl md:text-2xl font-semibold mb-2 text-gray-400 uppercase tracking-widest">✍️ VANSH – PREMIUM SHORT-FORM SCRIPT WRITER</h1>
+            <h2 class="text-5xl md:text-7xl font-extrabold leading-tight">
+                <span class="metallic-text">Viral Scripts.</span>
+                <span class="block text-gray-300">2-Second Hooks.</span>
+            </h2>
+            <p class="text-xl mt-6 text-gray-400 max-w-2xl mx-auto italic">
+                Fast. Premium. US-trend optimized. Perfect for creators, coaches, and growing brands.
+            </p>
+            
+            <a href="#pricing" class="mt-10 inline-block px-8 py-3 bg-teal-500 text-gray-900 font-bold text-lg rounded-full shadow-lg hover:bg-teal-400 transition duration-300 transform hover:scale-105">
+                View Pricing & Packages
+            </a>
+        </header>
+
+        <!-- About Me Section -->
+        <section id="about" class="mb-16">
+            <h3 class="text-3xl font-bold mb-8 metallic-text border-b border-gray-700 pb-3">🙋‍♂️ About Me: The Script Architect</h3>
+            
+            <div class="premium-card p-6 rounded-xl mb-8">
+                <p class="text-gray-300 mb-4">
+                    Hey, I’m Vansh, a short-form script writer specializing in high-retention, high-impact videos. I help USA creators, coaches, and brands grow by leveraging scripts built on the intersection of trend and psychology.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Writing Advantage -->
+                <div class="premium-card p-6 rounded-xl">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-200">My Writing Advantage:</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><span class="text-teal-400 mr-2">→</span> Gen-Z Tone: Authentic & Native</li>
+                        <li><span class="text-teal-400 mr-2">→</span> Psychological Hooks (Stop the Scroll)</li>
+                        <li><span class="text-teal-400 mr-2">→</span> Trend-Based, US-Market Optimization</li>
+                        <li><span class="text-teal-400 mr-2">→</span> Story-Driven Pacing</li>
+                        <li><span class="text-teal-400 mr-2">→</span> CTA Optimized for Results</li>
+                    </ul>
+                </div>
+
+                <!-- Scripts That Deliver -->
+                <div class="premium-card p-6 rounded-xl">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-200">Scripts That Deliver:</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><span class="text-yellow-400 mr-2">→</span> Boost Retention</li>
+                        <li><span class="text-yellow-400 mr-2">→</span> Increase Views</li>
+                        <li><span class="text-yellow-400 mr-2">→</span> Improve Watch Time</li>
+                        <li><span class="text-yellow-400 mr-2">→</span> Build Identity & Trust</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Do / Deliverables -->
+        <section id="what-i-do" class="mb-16">
+            <h3 class="text-3xl font-bold mb-8 metallic-text border-b border-gray-700 pb-3">⚡ What I Do: High-Retention Scripts</h3>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Niches/Platforms -->
+                <div class="premium-card p-6 rounded-xl lg:col-span-2">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-200">Platforms & Niches</h4>
+                    <ul class="flex flex-wrap gap-2 text-sm">
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">TikTok</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Instagram Reels</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">YouTube Shorts</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Fitness Creators</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Coaches</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Realtors</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Small Businesses</li>
+                        <li class="bg-gray-700/50 px-3 py-1 rounded-full text-gray-200">Motivational Pages</li>
+                    </ul>
+                </div>
+
+                <!-- Deliverables Table -->
+                <div class="premium-card p-6 rounded-xl lg:col-span-1">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-200">Deliverables</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li>**The Hook:** Engineered to capture attention in the first 2 seconds.</li>
+                        <li>**Full Script:** Complete dialogue with pacing instructions.</li>
+                        <li>**CTA:** Optimized for engagement and conversion.</li>
+                        <li>**Trend Optimization:** Aligned with current USA platform virality signals.</li>
+                        <li>**Brand Voice Matching:** Ensures authenticity.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Scripts Section -->
+        <section id="scripts" class="mb-16">
+            <h3 class="text-3xl font-bold mb-8 metallic-text border-b border-gray-700 pb-3">🎬 Featured Scripts (Case Studies in Miniature)</h3>
+            <p class="text-gray-400 mb-6">See the premium quality and psychological engineering applied to different niches:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Script 1: Productivity -->
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-bold text-teal-400 mb-2">1️⃣ Productivity Script</p>
+                    <p class="text-xl font-semibold italic text-gray-200 mb-3">Hook: “You’re not lazy… you’re just overstimulated.”</p>
+                    <p class="text-sm text-gray-400">Script Core: Your brain isn’t meant for 45 notifications + 10 apps. You don’t lack discipline — you lack focus. Pick one task. Delete one app. Sleep one hour early.</p>
+                </div>
+                
+                <!-- Script 2: Fitness -->
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-bold text-teal-400 mb-2">2️⃣ Fitness Script</p>
+                    <p class="text-xl font-semibold italic text-gray-200 mb-3">Hook: “You’re not seeing gains because your diet sucks… not your workout.”</p>
+                    <p class="text-sm text-gray-400">Script Core: Stop training like a beast and eating like a rabbit. Muscles grow from calories + protein — not chaos.</p>
+                </div>
+                
+                <!-- Script 3: Business -->
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-bold text-teal-400 mb-2">3️⃣ Business Script</p>
+                    <p class="text-xl font-semibold italic text-gray-200 mb-3">Hook: “Your business isn’t losing customers… your content is.”</p>
+                    <p class="text-sm text-gray-400">Script Core: People follow stories, not brands. Be real. Be human. Tell stories — not features.</p>
+                </div>
+                
+                <!-- Script 4: Realtor -->
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-bold text-teal-400 mb-2">4️⃣ Realtor Script</p>
+                    <p class="text-xl font-semibold italic text-gray-200 mb-3">Hook: “Buying a house in 2025? Don’t make this $20,000 mistake.”</p>
+                    <p class="text-sm text-gray-400">Script Core: Don’t fall in love with the kitchen. Check neighborhood, repairs, loan terms. Buy with logic, not emotion.</p>
+                </div>
+
+                <!-- Script 5: Motivation (Full Width) -->
+                <div class="premium-card p-6 rounded-xl md:col-span-2">
+                    <p class="text-lg font-bold text-teal-400 mb-2">5️⃣ Motivation Script</p>
+                    <p class="text-xl font-semibold italic text-gray-200 mb-3">Hook: “You’re not stuck. You’re scared.”</p>
+                    <p class="text-sm text-gray-400">Script Core: Scared of failing. Scared of restarting. But staying the same is the real failure.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services & Pricing Section -->
+        <section id="pricing" class="mb-16">
+            <h3 class="text-3xl font-bold mb-8 metallic-text border-b border-gray-700 pb-3">💼 Services & Pricing</h3>
+            <p class="text-gray-400 mb-8">Choose the package that fits your content strategy.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- 1 Script -->
+                <div class="premium-card pricing-card-glow p-6 rounded-xl text-center">
+                    <h4 class="text-2xl font-bold text-gray-200 mb-2">⭐ 1 Script</h4>
+                    <p class="text-4xl font-extrabold metallic-text mb-4">$10</p>
+                    <p class="text-sm text-gray-400 mb-6">Includes Hook + Full Script + CTA. Perfect for testing the quality.</p>
+                    <a href="#contact" class="inline-block w-full py-2 bg-gray-700 text-white rounded-lg hover:bg-gray-600 transition">Order Now</a>
+                </div>
+
+                <!-- 3 Script Pack (Best for weekly posting) -->
+                <div class="premium-card pricing-card-glow best-value p-8 rounded-xl text-center transform scale-105">
+                    <p class="text-xs font-bold text-gray-900 bg-teal-400 rounded-full inline-block px-3 py-1 mb-2">BEST FOR WEEKLY POSTING</p>
+                    <h4 class="text-3xl font-bold text-gray-100 mb-2">⭐ 3 Script Pack</h4>
+                    <p class="text-5xl font-extrabold metallic-text mb-4">$25</p>
+                    <p class="text-sm text-gray-300 mb-6">The perfect weekly content bundle. Ideal for consistent growth.</p>
+                    <a href="#contact" class="inline-block w-full py-3 bg-teal-500 text-gray-900 font-bold rounded-lg hover:bg-teal-400 transition transform hover:scale-100">Start Weekly Growth</a>
+                </div>
+
+                <!-- 10 Script Monthly Pack -->
+                <div class="premium-card pricing-card-glow p-6 rounded-xl text-center">
+                    <h4 class="text-2xl font-bold text-gray-200 mb-2">⭐ 10 Script Monthly Pack</h4>
+                    <p class="text-4xl font-extrabold metallic-text mb-4">$40</p>
+                    <p class="text-sm text-gray-400 mb-6">The complete creator growth package. Maximize scale and results.</p>
+                    <a href="#contact" class="inline-block w-full py-2 bg-gray-700 text-white rounded-lg hover:bg-gray-600 transition">Scale Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Clients Love My Work -->
+        <section id="benefits" class="mb-16">
+            <h3 class="text-3xl font-bold mb-8 metallic-text border-b border-gray-700 pb-3">🏆 Why Clients Love My Work</h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> USA-Trend Aligned</p>
+                    <p class="text-sm text-gray-400">Scripts are optimized for current US platform trends.</p>
+                </div>
+
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> High-Retention Style</p>
+                    <p class="text-sm text-gray-400">Gen-Z native tone for maximum watch time.</p>
+                </div>
+
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> Engineered Hooks</p>
+                    <p class="text-sm text-gray-400">Using psychological principles to stop the scroll.</p>
+                </div>
+
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> Fast Delivery (24 hours)</p>
+                    <p class="text-sm text-gray-400">Get your script ready for shooting quickly.</p>
+                </div>
+
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> Engaging Storytelling</p>
+                    <p class="text-sm text-gray-400">Content that connects, not just informs.</p>
+                </div>
+
+                <div class="premium-card p-5 rounded-xl">
+                    <p class="font-semibold text-gray-100"><span class="text-teal-400 mr-2">✓</span> Professional Communication</p>
+                    <p class="text-sm text-gray-400">Clear, prompt, and focused on your goals.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="pt-10 pb-20 text-center">
+            <h3 class="text-3xl font-bold mb-4 metallic-text">📞 Contact Vansh</h3>
+            <p class="text-gray-400 mb-8">Ready to stop scrolling and start growing? Let's discuss your next viral video.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-8">
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-semibold text-gray-300">📧 Email:</p>
+                    <a href="mailto:vanshraj220611@gmail.com" class="text-xl text-teal-400 hover:underline">vanshraj220611@gmail.com</a>
+                </div>
+                <div class="premium-card p-6 rounded-xl">
+                    <p class="text-lg font-semibold text-gray-300">💰 Payment:</p>
+                    <p class="text-xl text-gray-200">PayPal (Details shared privately)</p>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-4 border-t border-gray-800 mt-12">
+            <p class="text-xs text-gray-600">&copy; 2025 VANSH – Short-Form Script Writer. All rights reserved.</p>
+        </footer>
+
+    </div>
+    <!-- Add padding to the bottom of the body to account for the fixed nav on mobile -->
+    <div class="md:hidden h-20"></div> 
+</body>
+</html>
+
